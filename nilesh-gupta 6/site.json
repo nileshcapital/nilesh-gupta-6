@@ -1,0 +1,36 @@
+{
+  "site": {
+    "name": "Nilesh Gupta",
+    "title": "Capital Markets Professional",
+    "tagline": "Quant Research. Trading Tools. Strategy Automation.",
+    "location": "Gurgaon, India",
+    "email": "EDIT_YOUR_EMAIL_HERE",
+    "telegram": "EDIT_YOUR_TELEGRAM_HERE",
+    "linkedin": "EDIT_YOUR_LINKEDIN_HERE"
+  },
+  "navigation": [
+    { "label": "Home", "path": "/" },
+    { "label": "Research", "path": "/research/" },
+    { "label": "Tools", "path": "/tools/" },
+    { "label": "Strategy", "path": "/strategy/" },
+    { "label": "Developer", "path": "/developer/" },
+    { "label": "Journey", "path": "/journey/" },
+    { "label": "Books", "path": "/books/" },
+    { "label": "About", "path": "/about/" },
+    { "label": "Contact", "path": "/contact/" }
+  ],
+  "stats": {
+    "years_experience": "10+",
+    "orders_placed": "1M+",
+    "python_projects": "100+",
+    "people_helped": "50+",
+    "annual_income": "45-50 Lakhs",
+    "trading_pnl": "1Cr+"
+  },
+  "tools_count": 20,
+  "certifications": [
+    "NISM-XV Research Analyst (74%)",
+    "NISM-VIII Equity Derivatives (80%)"
+  ],
+  "brokers": ["Zerodha", "Angel One", "Kotak Neo", "Finvasia Shoonya"]
+}

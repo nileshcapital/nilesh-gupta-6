@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Contact — Nilesh Gupta</title>
+  <link rel="stylesheet" href="../assets/css/global.css" />
+  <style>
+    .contact-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 32px; }
+    .consult-card { background: linear-gradient(135deg,#4f46e5,#7c3aed); border-radius: 20px; padding: 38px; color: #fff; }
+    .consult-card .ct { font-size: 11px; color: rgba(255,255,255,0.55); letter-spacing: 0.18em; margin-bottom: 10px; font-weight: 600; }
+    .consult-card h3 { font-size: 26px; font-weight: 800; margin-bottom: 12px; line-height: 1.2; }
+    .restricted-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2); border-radius: 24px; padding: 6px 16px; font-size: 12px; color: #c7d2fe; margin-bottom: 18px; }
+    .consult-card p { font-size: 14px; color: rgba(255,255,255,0.62); line-height: 1.8; margin-bottom: 20px; }
+    .consult-topics { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+    .ct-tag { background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.15); border-radius: 6px; font-size: 12px; color: #c7d2fe; padding: 5px 12px; }
+    .white-btn { background: #fff; color: #4f46e5; font-size: 13px; font-weight: 700; padding: 13px 26px; border-radius: 10px; border: none; cursor: pointer; display: inline-block; text-decoration: none; }
+    .reach-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 20px; padding: 38px; }
+    .reach-card h3 { font-size: 20px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+    .reach-card .sub { font-size: 13px; color: var(--text-dim); margin-bottom: 28px; line-height: 1.6; }
+    .channel { display: flex; align-items: flex-start; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--border); }
+    .channel:last-child { border-bottom: none; }
+    .ch-icon { width: 48px; height: 48px; border-radius: 12px; background: var(--indigo-dim); border: 1px solid var(--indigo-bdr); display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+    .ch-label { font-size: 10px; color: var(--text-faint); letter-spacing: 0.12em; margin-bottom: 3px; font-weight: 600; }
+    .ch-val { font-size: 14px; color: var(--text); font-weight: 600; }
+    .ch-val a { color: var(--indigo); text-decoration: none; }
+    .ch-val a:hover { text-decoration: underline; }
+    .cs-badge { background: #fef3c7; color: #92400e; font-size: 10px; font-weight: 600; padding: 2px 8px; border-radius: 4px; margin-left: 8px; }
+    @media(max-width:900px){
+      .contact-grid { grid-template-columns:1fr; gap:20px; }
+      .consult-card { padding:28px 22px; border-radius:14px; }
+      .reach-card { padding:28px 22px; border-radius:14px; }
+    }
+    @media(max-width:600px){
+      .consult-card, .reach-card { padding:22px 18px; }
+      .ch-icon { width:40px; height:40px; font-size:18px; }
+      .ch-val { font-size:13px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="site-nav">
+    <a href="/" class="nav-logo">NILESH<span> GUPTA</span></a>
+    <ul class="nav-links">
+      <li><a href="/">HOME</a></li><li><a href="/research/">RESEARCH</a></li>
+      <li><a href="/investment-approach/">INVESTMENT</a></li>
+      <li><a href="/tools/">TOOLS</a></li><li><a href="/strategy/">STRATEGY</a></li>
+      <li><a href="/developer/">DEVELOPER</a></li><li><a href="/journey/">JOURNEY</a></li>
+      <li><a href="/books/">BOOKS</a></li><li><a href="/about/">ABOUT</a></li>
+      <li><a href="/contact/" class="active">CONTACT</a></li>
+    </ul>
+    <a href="/contact/" class="nav-cta">FREE CONSULT →</a>
+  </nav>
+
+  <div class="page-header">
+    <div class="breadcrumb"><a href="/">HOME</a> → CONTACT</div>
+    <h1>Let's <span>Connect.</span></h1>
+    <p class="header-sub">Reach out on Telegram or Email — I respond to every genuine enquiry. Consultations are available on weekends only.</p>
+  </div>
+
+  <section class="section">
+    <div class="contact-grid">
+      <div class="consult-card">
+        <div class="ct">LIMITED ACCESS · WEEKENDS ONLY</div>
+        <h3>Free 30-Minute Market Consultation</h3>
+        <div class="restricted-badge">🌍 Exclusively for NRI, HNI, US &amp; European Citizens</div>
+        <p>Whether you want to review your portfolio, understand investment options, or get clarity on a specific financial question — I offer a free 30-minute expert consultation. No sales pitch. Just genuine, honest market guidance.</p>
+        <div class="consult-topics">
+          <span class="ct-tag">Portfolio Review</span>
+          <span class="ct-tag">Investment Strategy</span>
+          <span class="ct-tag">Risk Management</span>
+          <span class="ct-tag">Market Analysis</span>
+          <span class="ct-tag">Financial Planning</span>
+          <span class="ct-tag">Algo Systems</span>
+        </div>
+        <a href="https://t.me/Ngsgupta" target="_blank" class="white-btn">Message on Telegram →</a>
+      </div>
+
+      <div class="reach-card">
+        <h3>Reach Me Directly</h3>
+        <p class="sub">Fastest response on Telegram. Email for detailed, longer discussions.</p>
+
+        <div class="channel">
+          <div class="ch-icon">📱</div>
+          <div>
+            <div class="ch-label">TELEGRAM — FASTEST RESPONSE</div>
+            <div class="ch-val"><a href="https://t.me/Ngsgupta" target="_blank">t.me/Ngsgupta</a></div>
+          </div>
+        </div>
+
+        <div class="channel">
+          <div class="ch-icon">✉️</div>
+          <div>
+            <div class="ch-label">EMAIL</div>
+            <div class="ch-val"><a href="mailto:nilesh.gupta326@gmail.com">nilesh.gupta326@gmail.com</a></div>
+          </div>
+        </div>
+
+        <div class="channel" style="opacity:0.4;">
+          <div class="ch-icon">💼</div>
+          <div>
+            <div class="ch-label">LINKEDIN <span class="cs-badge">COMING SOON</span></div>
+            <div class="ch-val" style="color:var(--text-faint);">Profile being updated</div>
+          </div>
+        </div>
+
+        <div class="channel" style="opacity:0.4;">
+          <div class="ch-icon">▶️</div>
+          <div>
+            <div class="ch-label">YOUTUBE <span class="cs-badge">COMING SOON</span></div>
+            <div class="ch-val" style="color:var(--text-faint);">Channel launching soon</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--bg2);">
+    <div class="section-label">WHO I HELP</div>
+    <h2 class="section-title">Guided <span>50+ People Globally.</span></h2>
+    <p class="section-sub">Friends, family, and professional connections across India, the United States, and Europe — helping them understand markets and build a foundation for long-term financial independence.</p>
+    <div class="grid-3">
+      <div class="card"><div class="card-icon">🌱</div><div class="card-title">Complete Beginners</div><div class="card-desc">Never invested before? I help you understand the basics — what financial markets are, how to open a demat account, and how to think about risk before your first decision.</div></div>
+      <div class="card"><div class="card-icon">📈</div><div class="card-title">Active Investors</div><div class="card-desc">Already investing but uncertain about your approach? Portfolio review, allocation guidance, and a structured framework for more disciplined, long-term wealth building.</div></div>
+      <div class="card"><div class="card-icon">🤖</div><div class="card-title">Market Professionals</div><div class="card-desc">Want to move to systematic, algorithmic market operations? I help you build a real, data-driven edge with proper risk frameworks and consistent execution discipline.</div></div>
+    </div>
+  </section>
+
+  <div class="disclaimer-bar">
+    <p><span class="warn">⚠ DISCLAIMER:</span> All consultations are for <strong>educational and informational purposes only.</strong> Nothing constitutes financial advice. <strong>I am NOT SEBI Registered.</strong> Always consult a SEBI-registered advisor before making investment decisions.</p>
+  </div>
+  <footer class="site-footer">
+    <div class="footer-logo">NILESH<span> GUPTA</span></div>
+    <nav class="footer-links"><a href="/">Home</a><a href="/research/">Research</a><a href="/tools/">Tools</a><a href="/about/">About</a></nav>
+    <div class="footer-copy">© 2025 · Gurgaon, India</div>
+  </footer>
+  <script src="../assets/js/global.js"></script>
+</body>
+</html>

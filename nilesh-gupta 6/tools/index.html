@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tools &amp; Projects — Nilesh Gupta</title>
+  <link rel="stylesheet" href="../assets/css/global.css" />
+  <style>
+    .projects-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .proj-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 8px; padding: 20px; display: flex; flex-direction: column; transition: border-color 0.25s; }
+    .proj-card:hover { border-color: var(--green-bdr); background: var(--bg3); }
+    .proj-num { font-size: 28px; font-weight: 700; color: var(--green); opacity: 0.2; line-height: 1; margin-bottom: 8px; }
+    .proj-title { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
+    .proj-desc { font-size: 11px; color: var(--text-dim); line-height: 1.7; flex: 1; margin-bottom: 14px; }
+    .proj-link { font-size: 10px; color: var(--green); text-decoration: none; letter-spacing: 0.08em; }
+    .proj-link:hover { text-decoration: underline; }
+    @media (max-width: 900px) { .projects-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px)  { .projects-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 768px)  {
+      .proj-card { padding: 16px; border-radius: 10px; }
+      .proj-num { font-size: 22px; }
+      .proj-title { font-size: 13px; }
+      .proj-desc { font-size: 11px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="site-nav">
+    <a href="/" class="nav-logo">NILESH<span> GUPTA</span></a>
+    <ul class="nav-links">
+      <li><a href="/">HOME</a></li><li><a href="/research/">RESEARCH</a></li>
+      <li><a href="/tools/" class="active">TOOLS</a></li><li><a href="/strategy/">STRATEGY</a></li>
+      <li><a href="/developer/">DEVELOPER</a></li><li><a href="/journey/">JOURNEY</a></li>
+      <li><a href="/books/">BOOKS</a></li><li><a href="/about/">ABOUT</a></li><li><a href="/contact/">CONTACT</a></li>
+    </ul>
+    <a href="/contact/" class="nav-cta">FREE CONSULT →</a>
+  </nav>
+
+  <div class="hero-img-wrap">
+    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1600&q=70" alt="Tools" class="hero-img" />
+    <div class="hero-img-overlay"></div>
+  </div>
+
+  <div class="page-header">
+    <div class="breadcrumb"><a href="/">HOME</a> → TOOLS &amp; PROJECTS</div>
+    <h1>Market Analysis Tools &amp; <span>Python Systems.</span></h1>
+    <p class="header-sub">20 production-grade algorithmic systems built from scratch — covering arbitrage, options automation, risk management, backtesting, and live execution across Indian markets.</p>
+    
+  </div>
+
+  <div class="stat-strip">
+    <div class="stat-block"><div class="stat-num">20+</div><div class="stat-label">SYSTEMS BUILT</div></div>
+    <div class="stat-block"><div class="stat-num">4</div><div class="stat-label">BROKER APIs INTEGRATED</div></div>
+    <div class="stat-block"><div class="stat-num">Python</div><div class="stat-label">PRIMARY LANGUAGE</div></div>
+    <div class="stat-block"><div class="stat-num">Live</div><div class="stat-label">PRODUCTION DEPLOYED</div></div>
+  </div>
+
+  <section class="section">
+    <div class="section-label">ALL PROJECTS</div>
+    <h2 class="section-title">Built From <span>Scratch.</span></h2>
+    <p class="section-sub">Every system below was designed, coded, tested, and deployed by me — solving real problems in live Indian markets.</p>
+
+    <div class="projects-grid">
+      <div class="proj-card">
+        <div class="proj-num">01</div>
+        <div class="proj-title">Arbitrage System</div>
+        <div class="proj-desc">Cross-broker and cross-exchange price discrepancy detector with automated execution. Scans Zerodha, Angel One, Kotak, and Finvasia simultaneously for profitable arbitrage windows.</div>
+        <span class="tag">Arbitrage</span><span class="tag">Multi-broker</span><span class="tag">Real-time</span>
+        <a href="projects/arbitrage-system/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">02</div>
+        <div class="proj-title">Synthetic Futures System</div>
+        <div class="proj-desc">Replicates Nifty/BankNifty futures P&L using options (Buy ATM Call + Sell ATM Put). Useful when futures premium is unfavorable or for capital efficiency via options margin.</div>
+        <span class="tag">Synthetic</span><span class="tag">Options</span><span class="tag">Futures Replication</span>
+        <a href="projects/synthetic-futures/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">03</div>
+        <div class="proj-title">Box Spread System</div>
+        <div class="proj-desc">Identifies and executes risk-free box spread arbitrage in Nifty/BankNifty options — where the combined position guarantees a fixed profit regardless of market movement.</div>
+        <span class="tag">Box Spread</span><span class="tag">Risk-Free</span><span class="tag">Arbitrage</span>
+        <a href="projects/box-spread/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">04</div>
+        <div class="proj-title">Iron Condor Automation</div>
+        <div class="proj-desc">Automated Iron Condor builder for weekly Nifty/BankNifty expiries. Selects OTM strikes based on delta targets, monitors Greeks, and exits at defined profit/loss thresholds.</div>
+        <span class="tag">Iron Condor</span><span class="tag">Delta</span><span class="tag">Weekly Expiry</span>
+        <a href="projects/iron-condor/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">05</div>
+        <div class="proj-title">Straddle / Strangle Builder</div>
+        <div class="proj-desc">ATM straddle and OTM strangle entry system with IV Rank filter. Enters short premium positions when IV is elevated and exits on theta decay or defined P&L targets.</div>
+        <span class="tag">Straddle</span><span class="tag">Strangle</span><span class="tag">IV Rank</span>
+        <a href="projects/straddle-builder/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">06</div>
+        <div class="proj-title">Options Greeks Calculator</div>
+        <div class="proj-desc">Real-time dashboard for Delta, Gamma, Theta, Vega, and Rho across entire options chains. Uses Black-Scholes with live NSE feed for accurate, refreshing Greeks display.</div>
+        <span class="tag">Delta</span><span class="tag">Theta</span><span class="tag">Vega</span><span class="tag">Gamma</span>
+        <a href="projects/options-greeks/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">07</div>
+        <div class="proj-title">Backtesting Framework</div>
+        <div class="proj-desc">Full-featured historical strategy backtesting engine. Import OHLCV data, define entry/exit logic, and get complete performance metrics — Sharpe, drawdown, win rate, CAGR.</div>
+        <span class="tag">Backtesting</span><span class="tag">Sharpe</span><span class="tag">CAGR</span>
+        <a href="projects/backtesting-framework/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">08</div>
+        <div class="proj-title">Broker API Integration Suite</div>
+        <div class="proj-desc">Unified Python wrapper for 4 broker APIs — Zerodha KiteConnect, Angel One SmartAPI, Kotak Neo, and Finvasia Shoonya. One interface, all brokers, live order management.</div>
+        <span class="tag">Zerodha</span><span class="tag">Angel One</span><span class="tag">Kotak</span><span class="tag">Finvasia</span>
+        <a href="projects/broker-api-suite/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">09</div>
+        <div class="proj-title">Live P&amp;L Dashboard</div>
+        <div class="proj-desc">Real-time portfolio P&amp;L tracker with MTM updates, position-wise breakdown, day P&L vs overall, and drawdown alerts. Runs across all 4 broker accounts simultaneously.</div>
+        <span class="tag">Live P&L</span><span class="tag">MTM</span><span class="tag">Multi-broker</span>
+        <a href="projects/live-pnl-dashboard/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">10</div>
+        <div class="proj-title">Stock Screener Bot</div>
+        <div class="proj-desc">Technical screening across 500+ NSE stocks using RSI, MACD, Bollinger Bands, and volume filters. Runs pre-market every morning and delivers a filtered watchlist via Telegram.</div>
+        <span class="tag">Screener</span><span class="tag">RSI</span><span class="tag">Telegram</span>
+        <a href="projects/stock-screener-bot/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">11</div>
+        <div class="proj-title">Intraday Signal Generator</div>
+        <div class="proj-desc">Live buy/sell signal system for Nifty and BankNifty intraday. Uses candle patterns, volume confirmation, and VWAP-based logic to generate high-probability setups in real time.</div>
+        <span class="tag">Intraday</span><span class="tag">VWAP</span><span class="tag">Signals</span>
+        <a href="projects/intraday-signal/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">12</div>
+        <div class="proj-title">Risk Management System</div>
+        <div class="proj-desc">Automated position sizing, max daily drawdown enforcement, correlation-aware portfolio controls, and kill-switch logic. Runs alongside all live market execution systems as a safety layer.</div>
+        <span class="tag">Risk</span><span class="tag">Position Sizing</span><span class="tag">Drawdown</span>
+        <a href="projects/risk-management/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">13</div>
+        <div class="proj-title">Volatility Surface Analyzer</div>
+        <div class="proj-desc">Maps the IV surface across all strikes and expiries for Nifty and BankNifty. Detects volatility skew, term structure anomalies, and IV crush opportunities around events.</div>
+        <span class="tag">IV Surface</span><span class="tag">Skew</span><span class="tag">Events</span>
+        <a href="projects/volatility-surface/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">14</div>
+        <div class="proj-title">PCR &amp; OI Analyzer</div>
+        <div class="proj-desc">Real-time Put-Call Ratio and Open Interest tracker for Nifty/BankNifty. Detects OI buildup, unwinding, and max-pain levels to gauge market direction and support/resistance.</div>
+        <span class="tag">PCR</span><span class="tag">OI</span><span class="tag">Max Pain</span>
+        <a href="projects/pcr-oi-analyzer/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">15</div>
+        <div class="proj-title">Options Chain Scraper</div>
+        <div class="proj-desc">Automated pipeline that scrapes the full NSE options chain every minute — storing IV, OI, volume, and bid-ask data for all strikes in a local database for analysis.</div>
+        <span class="tag">Data Pipeline</span><span class="tag">NSE</span><span class="tag">Database</span>
+        <a href="projects/options-chain-scraper/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">16</div>
+        <div class="proj-title">Nifty Expiry Rollover System</div>
+        <div class="proj-desc">Automated position rollover system for weekly and monthly expiries. Detects expiry week, calculates optimal roll timing based on premium decay, and executes roll orders automatically.</div>
+        <span class="tag">Expiry</span><span class="tag">Rollover</span><span class="tag">Automation</span>
+        <a href="projects/expiry-rollover/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">17</div>
+        <div class="proj-title">Delta Hedging Bot</div>
+        <div class="proj-desc">Maintains delta-neutral positions dynamically by monitoring total portfolio delta and executing hedge trades when delta breaches defined thresholds. Supports gamma-scalping strategies.</div>
+        <span class="tag">Delta Neutral</span><span class="tag">Hedging</span><span class="tag">Gamma Scalping</span>
+        <a href="projects/delta-hedging-bot/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">18</div>
+        <div class="proj-title">Earnings Play Screener</div>
+        <div class="proj-desc">Scans NSE earnings calendar and identifies stocks with elevated IV Rank before results — for potential pre-earnings premium selling or directional plays based on historical earnings moves.</div>
+        <span class="tag">Earnings</span><span class="tag">IV Rank</span><span class="tag">Events</span>
+        <a href="projects/earnings-screener/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">19</div>
+        <div class="proj-title">Sector Rotation Analyzer</div>
+        <div class="proj-desc">Tracks FII/DII net flows, sector index performance, and relative strength to identify which sectors are being accumulated or distributed — aligning trades with institutional money flow.</div>
+        <span class="tag">FII/DII</span><span class="tag">Sectors</span><span class="tag">Relative Strength</span>
+        <a href="projects/sector-rotation/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+      <div class="proj-card">
+        <div class="proj-num">20</div>
+        <div class="proj-title">Telegram Alert Bot</div>
+        <div class="proj-desc">Real-time trading alerts, P&amp;L updates, screener results, and risk warnings — delivered directly to Telegram. Integrates with all other systems as the notification backbone.</div>
+        <span class="tag">Telegram</span><span class="tag">Alerts</span><span class="tag">Notifications</span>
+        <a href="projects/telegram-alert-bot/" class="proj-link" style="margin-top:14px;">VIEW DETAILS →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="connect-banner">
+      <div>
+        <div class="banner-tag">NEED A CUSTOM SYSTEM?</div>
+        <div class="banner-title">Discuss Your Trading Automation Needs</div>
+        <div class="banner-sub">Strategy automation <span>•</span> Broker API setup <span>•</span> Backtesting frameworks</div>
+      </div>
+      <a href="/contact/" class="btn btn-primary">FREE CONSULTATION →</a>
+    </div>
+  </section>
+
+  <div class="disclaimer-bar">
+    <p><span class="warn">⚠ DISCLAIMER:</span> All tools are for <strong>educational purposes only.</strong> Not financial advice. <strong>NOT SEBI Registered.</strong> Do your own research.</p>
+  </div>
+  <footer class="site-footer">
+    <div class="footer-logo">NILESH<span> GUPTA</span</div>
+    <nav class="footer-links"><a href="/">Home</a><a href="/research/">Research</a><a href="/strategy/">Strategy</a><a href="/contact/">Contact</a></nav>
+    <div class="footer-copy">© 2025 · Gurgaon, India</div>
+  </footer>
+  <script src="../assets/js/global.js"></script>
+</body>
+</html>

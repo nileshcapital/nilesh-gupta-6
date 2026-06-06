@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Investment Approach — Nilesh Gupta</title>
+  <link rel="stylesheet" href="../assets/css/global.css" />
+  <style>
+    .framework-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: all 0.3s;
+    }
+    .framework-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 60px rgba(99,102,241,0.14);
+      border-color: var(--indigo-bdr);
+    }
+    .fc-header {
+      background: linear-gradient(135deg,#4f46e5,#7c3aed);
+      padding: 28px 32px;
+      position: relative;
+      overflow: hidden;
+    }
+    .fc-header::after {
+      content: '';
+      position: absolute;
+      right: -30px;
+      top: -30px;
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.06);
+    }
+    .fc-num {
+      font-size: 52px;
+      font-weight: 800;
+      color: rgba(255,255,255,0.12);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .fc-name {
+      font-size: 22px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+    .fc-tagline {
+      font-size: 13px;
+      color: rgba(255,255,255,0.62);
+      line-height: 1.6;
+    }
+    .fc-body { padding: 28px 32px; }
+    .fc-desc {
+      font-size: 14px;
+      color: var(--text-dim);
+      line-height: 1.85;
+      margin-bottom: 24px;
+    }
+    .fc-metrics {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .fc-metric {
+      background: var(--bg2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .fc-metric-label {
+      font-size: 10px;
+      color: var(--text-faint);
+      letter-spacing: 0.1em;
+      margin-bottom: 4px;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+    .fc-metric-val {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--indigo);
+    }
+    .fc-method {
+      font-size: 13px;
+      color: var(--text-dim);
+      line-height: 1.75;
+      padding: 14px 16px;
+      background: var(--indigo-dim);
+      border-left: 3px solid var(--indigo);
+      border-radius: 0 8px 8px 0;
+    }
+    .fc-method strong { color: var(--text); }
+
+    .philosophy-card {
+      background: linear-gradient(135deg,#0f172a,#1e293b);
+      border-radius: 20px;
+      padding: 48px 52px;
+      color: #fff;
+    }
+    .phil-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 24px;
+      margin-top: 36px;
+    }
+    .phil-item {
+      text-align: center;
+      padding: 24px 16px;
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 14px;
+    }
+    .phil-icon { font-size: 32px; margin-bottom: 14px; }
+    .phil-title { font-size: 15px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+    .phil-desc { font-size: 13px; color: rgba(255,255,255,0.45); line-height: 1.7; }
+
+    .nav-note {
+      background: #fef3c7;
+      border: 1px solid #fde68a;
+      border-radius: 12px;
+      padding: 14px 20px;
+      font-size: 13px;
+      color: #92400e;
+      margin-bottom: 32px;
+      line-height: 1.7;
+    }
+    @media(max-width:900px){
+      .phil-grid{grid-template-columns:1fr 1fr}
+      .philosophy-card{padding:32px 20px}
+      .grid-3{grid-template-columns:1fr}
+      .fc-header{padding:22px 24px}
+      .fc-body{padding:22px 24px}
+    }
+    @media(max-width:600px){
+      .phil-grid{grid-template-columns:1fr}
+      .fc-metrics{grid-template-columns:1fr 1fr}
+      .fc-name{font-size:18px}
+    }
+    @media(max-width:480px){
+      .fc-metrics{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <nav class="site-nav">
+    <a href="/" class="nav-logo">NILESH<span> GUPTA</span></a>
+    <ul class="nav-links">
+      <li><a href="/">HOME</a></li>
+      <li><a href="/research/">RESEARCH</a></li>
+      <li><a href="/investment-approach/" class="active">INVESTMENT</a></li>
+      <li><a href="/tools/">TOOLS</a></li>
+      <li><a href="/strategy/">STRATEGY</a></li>
+      <li><a href="/developer/">DEVELOPER</a></li>
+      <li><a href="/journey/">JOURNEY</a></li>
+      <li><a href="/books/">BOOKS</a></li>
+      <li><a href="/about/">ABOUT</a></li>
+      <li><a href="/contact/">CONTACT</a></li>
+    </ul>
+    <a href="/contact/" class="nav-cta">FREE CONSULT →</a>
+  </nav>
+
+  <div class="page-header">
+    <div class="breadcrumb"><a href="/">HOME</a> → INVESTMENT APPROACH</div>
+    <h1>My Investment <span>Frameworks.</span></h1>
+    <p class="header-sub">
+      Three proprietary frameworks built from 10+ years of real-world capital markets experience —
+      self-made, research-driven, and built from real markets, not from a classroom.
+    </p>
+  </div>
+
+  <div class="stat-strip">
+    <div class="stat-block"><div class="stat-num">3</div><div class="stat-label">Proprietary Frameworks</div></div>
+    <div class="stat-block"><div class="stat-num">10+</div><div class="stat-label">Years Refined</div></div>
+    <div class="stat-block"><div class="stat-num">35–50%</div><div class="stat-label">Target Returns (Framework 1)</div></div>
+    <div class="stat-block"><div class="stat-num">NISM</div><div class="stat-label">Research Analyst Certified</div></div>
+  </div>
+
+  <section class="section">
+    <div class="section-label">INVESTMENT FRAMEWORKS</div>
+    <h2 class="section-title">Three Approaches. <span>One Discipline.</span></h2>
+    <p class="section-sub">
+      Each framework is designed for a specific market opportunity — from deep-value micro-caps
+      to high-conviction thematic bets. All share the same foundation: rigorous research,
+      disciplined risk management, and a long-term mindset.
+    </p>
+
+    <div class="grid-3">
+
+      <!-- Framework 1 -->
+      <div class="framework-card">
+        <div class="fc-header">
+          <div class="fc-num">01</div>
+          <div class="fc-name">Micro-Cap Deep Value</div>
+          <div class="fc-tagline">Buying under-researched, high-quality businesses before institutional discovery.</div>
+        </div>
+        <div class="fc-body">
+          <p class="fc-desc">
+            This framework targets small, under-researched businesses with strong fundamentals —
+            high Return on Capital Employed (ROCE), low debt, and scalable niche moats —
+            that are yet to appear on institutional investors' radar.
+            The objective is to enter before the crowd and exit after the re-rating.
+          </p>
+          <div class="fc-metrics">
+            <div class="fc-metric">
+              <div class="fc-metric-label">Investment Horizon</div>
+              <div class="fc-metric-val">3 – 5 Years</div>
+            </div>
+            <div class="fc-metric">
+              <div class="fc-metric-label">Target Return</div>
+              <div class="fc-metric-val">35 – 50%+</div>
+            </div>
+          </div>
+          <div class="fc-method">
+            <strong>Methodology:</strong> Fundamental screening for low debt, high free cash flow,
+            scalable niche moats, and strong management track record — before institutional discovery.
+          </div>
+        </div>
+      </div>
+
+      <!-- Framework 2 -->
+      <div class="framework-card">
+        <div class="fc-header" style="background:linear-gradient(135deg,#0369a1,#0284c7);">
+          <div class="fc-num">02</div>
+          <div class="fc-name">Special Situations</div>
+          <div class="fc-tagline">Exploiting mispricing caused by corporate actions before the market corrects.</div>
+        </div>
+        <div class="fc-body">
+          <p class="fc-desc">
+            Corporate events — demergers, spin-offs, restructurings, open offers, and NCLT proceedings —
+            create temporary information asymmetry and mispricing. This framework systematically identifies
+            and exploits these windows before the broader market recognises the true value being unlocked.
+          </p>
+          <div class="fc-metrics">
+            <div class="fc-metric">
+              <div class="fc-metric-label">Investment Horizon</div>
+              <div class="fc-metric-val">1 – 3 Years</div>
+            </div>
+            <div class="fc-metric">
+              <div class="fc-metric-label">Target Return</div>
+              <div class="fc-metric-val">30 – 40%+</div>
+            </div>
+          </div>
+          <div class="fc-method">
+            <strong>Methodology:</strong> Tracking NCLT orders, scheme of arrangements, holding company
+            discounts, and post-demerger re-rating opportunities with a clear catalyst timeline.
+          </div>
+        </div>
+      </div>
+
+      <!-- Framework 3 -->
+      <div class="framework-card">
+        <div class="fc-header" style="background:linear-gradient(135deg,#059669,#10b981);">
+          <div class="fc-num">03</div>
+          <div class="fc-name">Concentrated Thematic</div>
+          <div class="fc-tagline">High-conviction allocation in sectors with massive, multi-decade secular tailwinds.</div>
+        </div>
+        <div class="fc-body">
+          <p class="fc-desc">
+            Rather than diversifying into mediocrity, this framework builds a focused portfolio of
+            5 to 8 high-conviction positions in sectors experiencing powerful structural megatrends —
+            where market size, policy tailwinds, and business quality combine to deliver
+            compounding returns over years and decades.
+          </p>
+          <div class="fc-metrics">
+            <div class="fc-metric">
+              <div class="fc-metric-label">Investment Horizon</div>
+              <div class="fc-metric-val">5 – 10 Years</div>
+            </div>
+            <div class="fc-metric">
+              <div class="fc-metric-label">Target Return</div>
+              <div class="fc-metric-val">25 – 35%+</div>
+            </div>
+          </div>
+          <div class="fc-method">
+            <strong>Methodology:</strong> Identifying structural megatrends, selecting the best-positioned
+            businesses within them, and maintaining conviction through volatility with disciplined position sizing.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section class="section" style="background:var(--bg2);">
+    <div class="section-label">INVESTMENT PHILOSOPHY</div>
+    <h2 class="section-title">The Principles <span>Behind Every Decision.</span></h2>
+    <p class="section-sub">
+      Before any framework is applied, these core principles govern every investment decision.
+      They are not rules imposed from outside — they are lessons earned from real markets, over real years.
+    </p>
+    <div class="philosophy-card">
+      <div style="font-size:16px;color:rgba(255,255,255,0.55);line-height:1.8;max-width:700px;">
+        My approach is best described as <strong style="color:#a5b4fc;">GARP — Growth at a Reasonable Price</strong>.
+        I seek businesses that offer above-market growth potential at valuations that provide an adequate
+        margin of safety. This lens is applied across all three frameworks, ensuring that neither
+        growth nor value is sacrificed in isolation.
+      </div>
+      <div class="phil-grid">
+        <div class="phil-item">
+          <div class="phil-icon">🔬</div>
+          <div class="phil-title">Research First</div>
+          <div class="phil-desc">Every position is preceded by deep fundamental and technical analysis. No shortcuts. No tips. No rumours.</div>
+        </div>
+        <div class="phil-item">
+          <div class="phil-icon">🛡️</div>
+          <div class="phil-title">Capital Preservation</div>
+          <div class="phil-desc">Protecting capital is the primary objective. Returns are a consequence of not losing — not the other way around.</div>
+        </div>
+        <div class="phil-item">
+          <div class="phil-icon">⏳</div>
+          <div class="phil-title">Patience as an Edge</div>
+          <div class="phil-desc">The best returns come from holding great businesses through volatility. Impatience is the market's biggest tax.</div>
+        </div>
+        <div class="phil-item">
+          <div class="phil-icon">📐</div>
+          <div class="phil-title">Disciplined Sizing</div>
+          <div class="phil-desc">Position sizing is as important as stock selection. Maximum 2% capital at risk per position, without exception.</div>
+        </div>
+        <div class="phil-item">
+          <div class="phil-icon">🤖</div>
+          <div class="phil-title">Systems Over Emotions</div>
+          <div class="phil-desc">Algorithmic systems remove emotional bias from execution. Strategy is human; execution is systematic.</div>
+        </div>
+        <div class="phil-item">
+          <div class="phil-icon">🌐</div>
+          <div class="phil-title">Global Context</div>
+          <div class="phil-desc">Indian markets do not operate in isolation. FII flows, US Fed, DXY, and crude are always part of the analysis.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="connect-banner">
+      <div>
+        <div class="banner-tag">DISCUSS AN INVESTMENT IDEA · WEEKENDS ONLY</div>
+        <div class="banner-title">Free 30-Minute Investment Consultation</div>
+        <div class="banner-sub">For NRI, HNI, US &amp; European citizens <span>•</span> Portfolio review <span>•</span> Framework discussion</div>
+      </div>
+      <a href="/contact/" class="btn btn-primary">BOOK FREE SLOT →</a>
+    </div>
+  </section>
+
+  <div class="disclaimer-bar">
+    <p><span class="warn">⚠ DISCLAIMER:</span> All frameworks and approaches described are for <strong>educational and informational purposes only.</strong> Nothing constitutes financial advice or investment recommendations. <strong>I am NOT SEBI Registered.</strong> Target returns are illustrative and not guaranteed. Always conduct your own research before investing.</p>
+  </div>
+  <footer class="site-footer">
+    <div class="footer-logo">NILESH<span> GUPTA</span></div>
+    <nav class="footer-links">
+      <a href="/">Home</a><a href="/research/">Research</a>
+      <a href="/tools/">Tools</a><a href="/strategy/">Strategy</a><a href="/contact/">Contact</a>
+    </nav>
+    <div class="footer-copy">© 2025 · Gurgaon, India</div>
+  </footer>
+  <script src="../assets/js/global.js"></script>
+</body>
+</html>
